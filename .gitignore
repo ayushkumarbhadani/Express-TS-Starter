@@ -1,0 +1,76 @@
+# Dependencies
+
+node_modules/
+
+# Build Output
+
+dist/
+coverage/
+
+# Environment Variables
+
+.env
+.env.*
+!.env.example
+!.env.docker.example
+
+# Logs
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime Data
+
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# IDEs
+
+.vscode/
+.idea/
+
+# TypeScript
+
+*.tsbuildinfo
+
+# ESLint Cache
+
+.eslintcache
+
+# Prettier Cache
+
+.prettier-cache
+
+# Docker
+
+docker-data/
+
+# Testing
+
+.nyc_output/
+
+# Temporary Files
+
+tmp/
+temp/
+
+# MongoDB
+
+data/
+dump/
+
+# Misc
+
+*.swp
+*.swo
